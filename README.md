@@ -18,7 +18,7 @@ Prérequis : JDK 17 ou supérieur.
 
 ```bash
 mkdir -p out
-javac -d out $(find src/main/java -name '*.java')
+javac -encoding UTF-8 -d out $(find src/main/java -name '*.java')
 java -cp out com.anass.taskmanager.Main 8080
 ```
 
@@ -47,7 +47,7 @@ curl -X DELETE http://localhost:8080/tasks/1
 
 ```bash
 mkdir -p out-test
-javac -d out-test $(find src/main/java src/test/java -name '*.java')
+javac -encoding UTF-8 -d out-test $(find src/main/java src/test/java -name '*.java')
 java -cp out-test com.anass.taskmanager.TaskStoreTest
 ```
 
